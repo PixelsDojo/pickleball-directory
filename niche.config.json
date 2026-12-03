@@ -1,0 +1,74 @@
+{
+  "siteName": "Pickleball Court Finder",
+  "siteUrl": "https://example.com",
+  "tagline": "Find pickleball courts near you in every US state.",
+  "accent": "#1f5fa8",
+  "itemSingular": "pickleball court",
+  "itemPlural": "pickleball courts",
+  "itemTitle": "Pickleball courts",
+  "clusterMeters": 120,
+  "overpassSelectors": ["nwr[\"sport\"~\"pickleball\"]"],
+  "attributes": [
+    { "label": "Courts", "keys": ["_count"] },
+    { "label": "Type", "keys": ["leisure"], "map": { "pitch": "Outdoor court", "sports_centre": "Sports centre", "sports_hall": "Indoor hall", "park": "Park", "recreation_ground": "Recreation ground", "fitness_centre": "Fitness centre", "track": null } },
+    { "label": "Indoor", "keys": ["indoor", "covered"], "map": { "yes": "Yes – indoor/covered", "no": "No – outdoor" } },
+    { "label": "Lights", "keys": ["lit"], "map": { "yes": "Yes – evening play", "no": "No lights" } },
+    { "label": "Surface", "keys": ["surface"], "map": { "asphalt": "Asphalt", "concrete": "Concrete", "acrylic": "Acrylic (hard court)", "wood": "Wood", "artificial_turf": "Artificial turf", "clay": "Clay", "tartan": "Rubber" } },
+    { "label": "Sports", "keys": ["sport"], "map": { "pickleball": null }, "mapOther": "Shared: {v}" },
+    { "label": "Cost", "keys": ["fee"], "map": { "no": "Free", "yes": "Fee charged" } },
+    { "label": "Access", "keys": ["access"], "map": { "yes": "Public", "public": "Public", "customers": "Customers only", "members": "Members only", "private": "Private", "permissive": "Public (permitted)" } },
+    { "label": "Hours", "keys": ["opening_hours"], "map": { "24/7": "Open 24/7" } },
+    { "label": "Run by", "keys": ["operator"] }
+  ],
+  "badges": [
+    { "key": "indoor", "values": ["yes"], "text": "Indoor" },
+    { "key": "lit", "values": ["yes"], "text": "Lit" },
+    { "key": "fee", "values": ["no"], "text": "Free" }
+  ],
+  "highlight": {
+    "key": "lit", "values": ["yes"],
+    "summary": "{n} locations have lights for evening play.",
+    "stateLine": "{n} have lights for evening play.",
+    "cityLine": "{n} with lights for evening play."
+  },
+  "home": {
+    "title": "Pickleball Courts Near Me – Find Public, Indoor & Lit Courts",
+    "description": "Find pickleball courts near you. {count} public, indoor and lit pickleball court locations across the US with maps and directions.",
+    "h1": "Find pickleball courts near you",
+    "lead": "{count} pickleball court locations in {states} states – public parks, indoor centers and lit courts, with maps and directions.",
+    "html": "<h2>Find a game, wherever you are</h2><p>Pickleball is the fastest-growing sport in America, and courts are popping up in parks, community centers and gyms everywhere. Search by city or state above to find courts near you, see whether they're indoor or lit for evening play, and tap for directions.</p><p>Many public parks have free outdoor courts, often shared with tennis lines. Indoor courts at community and sports centers are great in winter or bad weather – check the listing and call ahead for open-play times.</p>"
+  },
+  "state": {
+    "title": "Pickleball Courts in {state} – {count} Places to Play",
+    "description": "Find {count} pickleball court locations in {state}. Public, indoor and lit courts in {cities} towns with maps and directions.",
+    "h1": "Pickleball courts in {state}",
+    "lead": "We list {count} pickleball court locations across {cities} towns in {state}.",
+    "citiesHeading": "{state} towns with pickleball courts"
+  },
+  "stateFaq": [
+    { "q": "How many pickleball courts are there in {state}?", "a": "We currently list {count} pickleball court locations in {state}, across {cities} towns. Many locations have several courts. The most listings are around {top}." },
+    { "q": "Where can I play pickleball at night in {state}?", "a": "{highlight} of the {state} locations we list are marked as having lights for evening play. Check each listing for details and confirm closing times locally." },
+    { "q": "Are public pickleball courts free?", "a": "Most outdoor courts in public parks are free and first-come, first-served. Indoor courts at community or private centers usually charge a drop-in fee or require membership." },
+    { "q": "Can I play pickleball on a tennis court?", "a": "Yes – many tennis courts have pickleball lines added, and some parks allow portable nets. A tennis court can fit up to four pickleball courts." }
+  ],
+  "city": {
+    "title": "Pickleball Courts near {city}, {st} – Locations & Map",
+    "description": "{count} pickleball court locations near {city}, {state}. See indoor and lit courts, surface, hours and directions.",
+    "h1": "Pickleball courts near {city}, {st}",
+    "lead": "There are {count} places to play pickleball near {city}, {state}.",
+    "leadOne": "There is 1 place to play pickleball near {city}, {state}.",
+    "nearbyHeading": "More courts within 60 miles",
+    "tipsHeading": "Tips for playing near {city}",
+    "tipsHtml": "<ul><li>Public courts are usually first-come, first-served – put your paddle in the paddle rack or queue if others are waiting.</li><li>Ask locals about open-play times; many parks have regular group sessions for all levels.</li><li>Outdoor courts can close for weather or maintenance – check before a long drive.</li><li>Bring outdoor balls for outdoor courts – indoor balls crack quickly on hard surfaces.</li></ul><p>New to the game? Read our <a href=\"{guide}\">beginner's guide to pickleball</a>.</p>"
+  },
+  "guide": {
+    "slug": "pickleball-for-beginners",
+    "title": "Pickleball for beginners: rules, gear and finding a court",
+    "description": "Everything you need to start playing pickleball: the basic rules, scoring, the gear you need and how to find a court and a game."
+  },
+  "adsense": {
+    "client": "",
+    "slots": { "top": "", "inline": "", "bottom": "" }
+  },
+  "analyticsHtml": ""
+}
